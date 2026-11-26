@@ -1,6 +1,10 @@
 # @tradejs/strategy-adaptive-momentum-ribbon
 
-TradeJS strategy plugin providing `AdaptiveMomentumRibbon`.
+AdaptiveMomentumRibbon watches for a change in the strength and direction of a
+move. It uses momentum and a Keltner channel, a band that widens or narrows
+with volatility.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/adaptive-momentum-ribbon).
 
 ## Strategy overview
 

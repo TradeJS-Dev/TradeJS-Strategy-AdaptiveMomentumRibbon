@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-adaptive-momentum-ribbon",
   "version": "3.0.5",
-  "description": "Momentum regime strategy using a smoothed oscillator, Keltner bias, and ATR risk controls for TradeJS.",
+  "description": "AdaptiveMomentumRibbon watches for a change in the strength and direction of a move.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {
